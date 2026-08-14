@@ -16,4 +16,6 @@ A responsive dental clinic website built with React.js, Vite, and Tailwind CSS.
 - Tailwind CSS
 - JavaScript
 
+## 🚀 Live Demo
 
+👉 [Visit Smile Dental Clinic](https://dental-clinic-website-ochre-tau.vercel.app/)
